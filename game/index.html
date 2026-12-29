@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Granite &amp; Gold — Curling</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="overlay">
+    <div class="panel" id="menu">
+      <h1>GRANITE <span>&amp;</span> GOLD</h1>
+      <p class="tag">A curling duel on midnight ice. Out-draw, out-hit and out-sweep the rival skip.</p>
+      <div class="row">
+        <label>Ends
+          <select id="endsSel"><option>2</option><option selected>4</option><option>6</option><option>8</option></select>
+        </label>
+        <label>Rival
+          <select id="diffSel"><option value="0">Club</option><option value="1" selected>Provincial</option><option value="2">World</option></select>
+        </label>
+        <label>Stones / end
+          <select id="stonesSel"><option>4</option><option selected>6</option><option>8</option></select>
+        </label>
+      </div>
+      <button id="startBtn">Take the ice</button>
+      <p class="how"><b>Drag back</b> from the stone to aim &amp; set weight, release to deliver.
+      <b>Q / E</b> set the curl. While your stone runs, <b>hold mouse / Space and sweep</b> — sweeping
+      keeps it straighter and carries it farther. Closest stone to the button scores;
+      every stone nearer than the rival's best counts. Last stone of the end is the <b>hammer</b>.</p>
+    </div>
+    <div class="panel hidden" id="endPanel">
+      <h2 id="endTitle">End 1</h2>
+      <p id="endText"></p>
+      <button id="nextBtn">Next end</button>
+    </div>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

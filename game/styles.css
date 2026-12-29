@@ -1,0 +1,19 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#060b16;color:#eaf2fb;font-family:"Segoe UI",system-ui,-apple-system,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#stage{position:relative;width:min(1280px,100vw);aspect-ratio:1280/800}
+#game{width:100%;height:100%;display:block;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.65),0 0 0 1px rgba(140,190,255,.18);cursor:crosshair;touch-action:none}
+#overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.panel{pointer-events:auto;background:linear-gradient(160deg,rgba(10,22,42,.94),rgba(8,16,32,.96));border:1px solid rgba(150,200,255,.35);border-radius:18px;padding:34px 44px;max-width:640px;text-align:center;box-shadow:0 24px 70px rgba(0,0,0,.7);backdrop-filter:blur(6px)}
+.panel.hidden{display:none}
+h1{font-size:52px;letter-spacing:3px;font-weight:800;background:linear-gradient(90deg,#bfe0ff,#fff 45%,#ffd98a);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 span{color:#ffd98a;-webkit-text-fill-color:#ffd98a}
+h2{font-size:38px;letter-spacing:2px;margin-bottom:10px}
+.tag{margin:10px 0 22px;color:#b9cfe6;font-size:16px}
+.row{display:flex;gap:18px;justify-content:center;margin-bottom:24px;flex-wrap:wrap}
+label{display:flex;flex-direction:column;gap:6px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#8fb4d8}
+select{background:#0d1d36;color:#eaf2fb;border:1px solid rgba(150,200,255,.4);border-radius:8px;padding:8px 12px;font-size:16px}
+button{background:linear-gradient(180deg,#ffd98a,#e8a93d);color:#231603;border:0;border-radius:12px;padding:14px 42px;font-size:19px;font-weight:800;letter-spacing:1px;cursor:pointer;box-shadow:0 10px 26px rgba(232,169,61,.35);transition:transform .12s}
+button:hover{transform:translateY(-2px)}
+.how{margin-top:22px;color:#9db8d4;font-size:13.5px;line-height:1.65;text-align:left}
+.how b{color:#eaf2fb}
+#endText{color:#c7daef;font-size:17px;line-height:1.6;margin-bottom:22px;white-space:pre-line}
