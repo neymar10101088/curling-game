@@ -20,9 +20,20 @@ http://localhost:8080.
   the **hammer** (last stone) passes to the team that did not score, blank
   ends keep the hammer, closest stone scores and every stone nearer than the
   opponent's best counts. Tied matches go to an extra end.
-- Choose 2/4/6/8 ends, 4/6/8 stones per end, and three rival strengths.
+- Choose 2/4/6/8 ends, 4/6/8 stones per end, and three rival skips.
   The AI skip evaluates draws, guards and takeouts by simulating candidate
   shots with the same physics before choosing.
+- **Three modes**: Championship match, Quick duel, and **Shot Challenge** —
+  eight hand-set puzzles (draw, corner guard, takeout, freeze, split the
+  house, around the guard, double clear, trophy stone) scored with stars.
+- **Call your shot** (keys 1–4: Draw / Guard / Takeout / Freeze): a target
+  marker shows the called spot and every stone is graded — Perfect, Great,
+  In Play, Off Target — with streaks, a live crowd meter and commentary.
+- **The ice changes every end** (championship, fast/keen, heavy, swingy):
+  friction and curl character shift, and the AI reads the same ice you do.
+- Arena presentation: tiered crowd that reacts to big shots, floodlights,
+  curler figures at the hack and house, and a persistent record of your
+  best challenge stars and match wins.
 
 Stone collisions, curl that grows as the stone slows, synthesised ice/clack/
 sweep audio, particles, a whole-sheet minimap and an end-by-end scoreboard
