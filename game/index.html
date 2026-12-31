@@ -12,8 +12,11 @@
   <div id="overlay">
     <div class="panel" id="menu">
       <h1>GRANITE <span>&amp;</span> GOLD</h1>
-      <p class="tag">A curling duel on midnight ice. Out-draw, out-hit and out-sweep the rival skip.</p>
+      <p class="tag">A curling duel on midnight ice. Out-draw, out-hit and out-sweep the rival skip — or solve eight shot puzzles under the lights.</p>
       <div class="row">
+        <label>Mode
+          <select id="modeSel"><option value="match" selected>Championship match</option><option value="challenge">Shot Challenge · 8 puzzles</option><option value="quick">Quick duel · 2 ends</option></select>
+        </label>
         <label>Ends
           <select id="endsSel"><option>2</option><option selected>4</option><option>6</option><option>8</option></select>
         </label>
@@ -25,10 +28,17 @@
         </label>
       </div>
       <button id="startBtn">Take the ice</button>
-      <p class="how"><b>Drag back</b> from the stone to aim &amp; set weight, release to deliver.
+      <p class="record" id="recordLine"></p>
+      <p class="how"><b>Call your shot</b> with 1–4 (Draw / Guard / Takeout / Freeze), then <b>drag back</b> from the stone to aim &amp; set weight, release to deliver.
       <b>Q / E</b> set the curl. While your stone runs, <b>hold mouse / Space and sweep</b> — sweeping
       keeps it straighter and carries it farther. Closest stone to the button scores;
       every stone nearer than the rival's best counts. Last stone of the end is the <b>hammer</b>.</p>
+    </div>
+    <div id="shotCalls" class="hidden">
+      <button data-call="draw" class="callBtn">1 · DRAW</button>
+      <button data-call="guard" class="callBtn">2 · GUARD</button>
+      <button data-call="takeout" class="callBtn">3 · TAKEOUT</button>
+      <button data-call="freeze" class="callBtn">4 · FREEZE</button>
     </div>
     <div class="panel hidden" id="endPanel">
       <h2 id="endTitle">End 1</h2>

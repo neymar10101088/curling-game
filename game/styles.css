@@ -17,3 +17,10 @@ button:hover{transform:translateY(-2px)}
 .how{margin-top:22px;color:#9db8d4;font-size:13.5px;line-height:1.65;text-align:left}
 .how b{color:#eaf2fb}
 #endText{color:#c7daef;font-size:17px;line-height:1.6;margin-bottom:22px;white-space:pre-line}
+
+.record{margin-top:12px;color:#ffd98a;font-size:13px;letter-spacing:1px;min-height:16px}
+#shotCalls{position:absolute;left:24px;bottom:24px;display:flex;gap:8px;pointer-events:auto}
+#shotCalls.hidden{display:none}
+.callBtn{padding:10px 16px;font-size:14px;border-radius:10px;background:rgba(10,24,46,.92);color:#cfe2f5;border:1px solid rgba(150,200,255,.45);box-shadow:none}
+.callBtn.active{background:linear-gradient(180deg,#ffd98a,#e8a93d);color:#231603;border-color:#ffd98a}
+.panel{max-width:720px}
